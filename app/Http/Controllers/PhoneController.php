@@ -6,6 +6,7 @@ use App\Models\Phone;
 use Illuminate\Http\Request;
 use App\Http\Requests\StorePhoneRequest;
 use App\Http\Requests\UpdatePhoneRequest;
+use Inertia\Inertia;
 
 
 class PhoneController extends Controller

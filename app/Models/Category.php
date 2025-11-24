@@ -9,7 +9,11 @@ class Category extends Model
 {
     use HasFactory;
 
+    // La PK correcta de tu tabla
     protected $primaryKey = 'id_category';
+
+    // Esto es importante para que Laravel sepa que incrementa la PK
+    public $incrementing = true;
 
     protected $fillable = [
         'category_name',
